@@ -1,0 +1,30 @@
+
+Customer Marketing Strategies
+
+Customer segmentation helps businesses create targeted marketing strategies based on customer income and spending behavior.
+
+Premium Customers:
+High income and high spending.
+Focus on exclusive offers, premium products, loyalty rewards, and retention.
+
+High Potential Customers:
+Low income and high spending.
+Focus on personalized recommendations, loyalty benefits, and affordable premium products.
+
+Regular Shoppers:
+Moderate income and moderate spending.
+Focus on repeat purchases, loyalty programs, and personalized offers.
+
+High-Income Low-Spending Customers:
+High income and low spending.
+Focus on understanding customer preferences, premium product demonstrations, and targeted engagement.
+
+Budget Customers:
+Low income and low spending.
+Focus on discounts, affordability, value-based offers, and budget-friendly bundles.
+
+General principle:
+Marketing strategies should match customer behavior rather than using identical campaigns for every segment.
+
+Note:
+These segment descriptions are interpretations of annual income and spending scores. They do not directly measure purchase frequency, customer activity, or actual loyalty.

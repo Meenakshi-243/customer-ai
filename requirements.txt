@@ -1,0 +1,11 @@
+streamlit
+pandas
+matplotlib
+scikit-learn
+plotly
+joblib
+sentence-transformers
+faiss-cpu
+numpy
+openrouter
+python-dotenv

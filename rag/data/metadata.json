@@ -1,0 +1,158 @@
+[
+  {
+    "filename": "budget_customer.txt",
+    "text": "Budget Customers"
+  },
+  {
+    "filename": "budget_customer.txt",
+    "text": "Budget customers have relatively low annual income and low spending scores."
+  },
+  {
+    "filename": "budget_customer.txt",
+    "text": "Customer characteristics:\n- Lower income\n- Lower spending behavior\n- Preference for affordable products"
+  },
+  {
+    "filename": "budget_customer.txt",
+    "text": "Recommended marketing strategies:\n- Offer discounts and seasonal promotions.\n- Recommend affordable products.\n- Provide value-for-money bundles.\n- Introduce budget-friendly packages.\n- Highlight savings and special offers."
+  },
+  {
+    "filename": "budget_customer.txt",
+    "text": "Business objective:\nEncourage purchases while maintaining affordability."
+  },
+  {
+    "filename": "budget_customer.txt",
+    "text": "Communication approach:\nHighlight discounts, affordability, savings, and product value."
+  },
+  {
+    "filename": "high_income_low_spending.txt",
+    "text": "High-Income Low-Spending Customers"
+  },
+  {
+    "filename": "high_income_low_spending.txt",
+    "text": "These customers have relatively high annual income but low spending scores."
+  },
+  {
+    "filename": "high_income_low_spending.txt",
+    "text": "Customer characteristics:\n- High income\n- Low spending behavior\n- Potential gap between purchasing capacity and spending activity"
+  },
+  {
+    "filename": "high_income_low_spending.txt",
+    "text": "Recommended marketing strategies:\n- Introduce premium products through personalized recommendations.\n- Offer exclusive trial experiences.\n- Provide product demonstrations.\n- Understand customer preferences through feedback.\n- Use targeted incentives to encourage purchases.\n- Highlight product quality and benefits."
+  },
+  {
+    "filename": "high_income_low_spending.txt",
+    "text": "Business objective:\nUnderstand barriers to spending and encourage greater customer engagement."
+  },
+  {
+    "filename": "high_income_low_spending.txt",
+    "text": "Communication approach:\nFocus on product value, quality, personalization, and customer preferences rather than relying only on discounts."
+  },
+  {
+    "filename": "high_potential_customer.txt",
+    "text": "High Potential Customers"
+  },
+  {
+    "filename": "high_potential_customer.txt",
+    "text": "High potential customers have relatively lower annual income but high spending scores."
+  },
+  {
+    "filename": "high_potential_customer.txt",
+    "text": "Customer characteristics:\n- Lower income compared with other segments.\n- High spending behavior.\n- Strong interest in purchasing."
+  },
+  {
+    "filename": "high_potential_customer.txt",
+    "text": "Recommended marketing strategies:\n- Provide personalized product recommendations.\n- Offer loyalty points and rewards.\n- Introduce affordable premium products.\n- Use cross-selling opportunities.\n- Provide value-based promotions.\n- Encourage repeat purchases."
+  },
+  {
+    "filename": "high_potential_customer.txt",
+    "text": "Business objective:\nMaintain strong engagement and encourage customer loyalty."
+  },
+  {
+    "filename": "high_potential_customer.txt",
+    "text": "Communication approach:\nFocus on product value, personalized offers, and loyalty benefits."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "Customer Marketing Strategies"
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "Customer segmentation helps businesses create targeted marketing strategies based on customer income and spending behavior."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "Premium Customers:\nHigh income and high spending.\nFocus on exclusive offers, premium products, loyalty rewards, and retention."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "High Potential Customers:\nLow income and high spending.\nFocus on personalized recommendations, loyalty benefits, and affordable premium products."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "Regular Shoppers:\nModerate income and moderate spending.\nFocus on repeat purchases, loyalty programs, and personalized offers."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "High-Income Low-Spending Customers:\nHigh income and low spending.\nFocus on understanding customer preferences, premium product demonstrations, and targeted engagement."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "Budget Customers:\nLow income and low spending.\nFocus on discounts, affordability, value-based offers, and budget-friendly bundles."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "General principle:\nMarketing strategies should match customer behavior rather than using identical campaigns for every segment."
+  },
+  {
+    "filename": "marketing_strategies.txt",
+    "text": "Note:\nThese segment descriptions are interpretations of annual income and spending scores. They do not directly measure purchase frequency, customer activity, or actual loyalty."
+  },
+  {
+    "filename": "premium_customer.txt",
+    "text": "Premium Customers"
+  },
+  {
+    "filename": "premium_customer.txt",
+    "text": "Premium customers have relatively high annual income and high spending scores."
+  },
+  {
+    "filename": "premium_customer.txt",
+    "text": "Customer characteristics:\n- High income\n- High spending behavior\n- Strong purchasing potential"
+  },
+  {
+    "filename": "premium_customer.txt",
+    "text": "Recommended marketing strategies:\n- Offer premium products and services.\n- Provide exclusive loyalty rewards.\n- Give early access to new products.\n- Offer personalized product recommendations.\n- Focus on customer retention.\n- Provide VIP experiences."
+  },
+  {
+    "filename": "premium_customer.txt",
+    "text": "Business objective:\nRetain valuable customers and encourage continued spending."
+  },
+  {
+    "filename": "premium_customer.txt",
+    "text": "Communication approach:\nUse exclusive, personalized messaging rather than generic discounts."
+  },
+  {
+    "filename": "regular_shopper.txt",
+    "text": "Regular Shoppers"
+  },
+  {
+    "filename": "regular_shopper.txt",
+    "text": "Regular shoppers have moderate average income and spending scores."
+  },
+  {
+    "filename": "regular_shopper.txt",
+    "text": "Customer characteristics:\n- Moderate income\n- Moderate spending behavior\n- Balanced purchasing potential"
+  },
+  {
+    "filename": "regular_shopper.txt",
+    "text": "Recommended marketing strategies:\n- Introduce loyalty programs.\n- Offer repeat-purchase incentives.\n- Recommend complementary products.\n- Provide seasonal promotions.\n- Create personalized product bundles."
+  },
+  {
+    "filename": "regular_shopper.txt",
+    "text": "Business objective:\nIncrease customer engagement and encourage repeat purchases."
+  },
+  {
+    "filename": "regular_shopper.txt",
+    "text": "Communication approach:\nUse personalized recommendations and reward continued engagement."
+  }
+]
