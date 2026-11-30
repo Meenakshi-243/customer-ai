@@ -377,22 +377,21 @@ The `.gitignore` file prevents sensitive files such as `.env` and Python cache f
 ---
 ## 📸 Application Screenshots
 
-### Dashboard
+## 📸 Application Screenshots
 
+### Dashboard
 ![CustomerAI Dashboard](images/dashboard.png)
 
 ### Customer Prediction
-
 ![Customer Prediction](images/prediction.png)
 
 ### Analytics
+![Analytics](images/analytics.png)
 
-![Analytics](images/analytics1.png)
-
-![Analytics](images/analytics2.png)
+### Ask CustomerAI
+![Ask CustomerAI](images/ask-customerai.png)
 
 ### Prediction History
-
 ![Prediction History](images/history.png)
 ---
 ## 🔮 Future Improvements
