@@ -375,7 +375,26 @@ API credentials are stored using environment variables rather than being hard-co
 The `.gitignore` file prevents sensitive files such as `.env` and Python cache files from being committed.
 
 ---
+## 📸 Application Screenshots
 
+### Dashboard
+
+![CustomerAI Dashboard](images/dashboard.png)
+
+### Customer Prediction
+
+![Customer Prediction](images/prediction.png)
+
+### Analytics
+
+![Analytics](images/analytics1.png)
+
+![Analytics](images/analytics2.png)
+
+### Prediction History
+
+![Prediction History](images/history.png)
+---
 ## 🔮 Future Improvements
 
 Potential future enhancements include:
